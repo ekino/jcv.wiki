@@ -43,7 +43,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## starts_with
 
@@ -67,7 +67,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## ends_with
 
@@ -91,7 +91,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## regex
 
@@ -115,7 +115,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## uuid
 
@@ -135,7 +135,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## not_null
 
@@ -155,7 +155,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## not_empty
 
@@ -175,7 +175,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## boolean_type
 
@@ -195,7 +195,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## string_type
 
@@ -215,7 +215,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## number_type
 
@@ -235,7 +235,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## array_type
 
@@ -255,7 +255,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## object_type
 
@@ -275,7 +275,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## url
 
@@ -295,7 +295,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## url_ending
 
@@ -319,7 +319,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## url_regex
 
@@ -343,7 +343,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## templated_url
 
@@ -363,7 +363,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## templated_url_ending
 
@@ -387,7 +387,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## templated_url_regex
 
@@ -411,7 +411,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#prodived-validators)
+[back to top ▲](#provided-validators)
 
 ## date_time_format
 
