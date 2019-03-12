@@ -1,6 +1,5 @@
-JCV comes with a library of pre-defined validators.
+JCV comes with a library of pre-defined validators :
 
-## Provided validators
 - [contains](#contains)
 - [starts_with](#starts_with)
 - [ends_with](#ends_with)
@@ -43,7 +42,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## starts_with
 
@@ -67,7 +66,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## ends_with
 
@@ -91,7 +90,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## regex
 
@@ -115,7 +114,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## uuid
 
@@ -135,7 +134,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## not_null
 
@@ -155,7 +154,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## not_empty
 
@@ -175,7 +174,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## boolean_type
 
@@ -195,7 +194,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## string_type
 
@@ -215,7 +214,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## number_type
 
@@ -235,7 +234,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## array_type
 
@@ -255,7 +254,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## object_type
 
@@ -275,7 +274,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## url
 
@@ -295,7 +294,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## url_ending
 
@@ -319,7 +318,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## url_regex
 
@@ -343,7 +342,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## templated_url
 
@@ -363,7 +362,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## templated_url_ending
 
@@ -387,7 +386,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## templated_url_regex
 
@@ -411,7 +410,7 @@ Expected JSON :
 }
 ```
 
-[back to top ▲](#provided-validators)
+[back to top ▲](#top)
 
 ## date_time_format
 
