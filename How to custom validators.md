@@ -4,6 +4,17 @@ Sometime you need something more specific than the pre-defined validators provid
 
 So in this situation, you may want to defined your own validators to be reused across various tests.
 
+## Table of contents
+
+* [How does it work ?](#how-does-it-work-)
+    * [Validator template](#validator-template)
+    * [Comparator](#comparator)
+* [A full working example](#a-full-working-example)
+    * [Case 1](#case-1)
+    * [Case 2](#case-2)
+    * [Case 3](#case-3)
+* [Inspiration](#inspiration)
+
 ## How does it work ?
 
 To create a custom validator you need 2 main things :
