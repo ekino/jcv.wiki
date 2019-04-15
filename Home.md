@@ -7,3 +7,7 @@ Welcome to the {#JCV#} wiki!
 ## "How to" articles
 
 - [How to create custom validators](./How-to-custom-validators)
+
+## Blog articles
+
+- (FRENCH) [JCV pour tester simplement et efficacement ses APIs REST en JAVA](./JCV pour tester simplement et efficacement ses APIs REST en JAVA.md)
