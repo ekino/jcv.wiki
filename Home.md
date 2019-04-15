@@ -10,4 +10,4 @@ Welcome to the {#JCV#} wiki!
 
 ## Blog articles
 
-- (FRENCH) [JCV pour tester simplement et efficacement ses APIs REST en JAVA](./JCV pour tester simplement et efficacement ses APIs REST en JAVA.md)
+- (FRENCH) [JCV pour tester simplement et efficacement ses APIs REST en JAVA](./JCV-pour-tester-simplement-et-efficacement-ses-APIs-REST-en-JAVA)
